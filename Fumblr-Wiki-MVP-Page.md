@@ -1,5 +1,5 @@
 # MVP List
-Fumblr is a clone to Tumblr designed for bloggers to blog anything in just about any way they want: audio, video, images, links, and of course text.
+Fumblr is a clone to Tumblr designed for bloggers to blog anything in just about any way they want: audio, video, images, links, and of course text.  Create blogs with whatever you stumble fumble or tumble into.
 
 ### Hosting on Heroku 
 
