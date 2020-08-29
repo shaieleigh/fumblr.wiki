@@ -4,4 +4,8 @@
 
 ***
 
-
+* #### [MVP List](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Fumblr-Wiki-MVP-Page)
+* #### [Schema]()
+* #### [Sample State]()
+* #### [Back-end Routes]()
+* #### [Front-end Routes]()
