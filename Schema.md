@@ -10,6 +10,12 @@
 | fullName    | varchar   | non-nullable |
 | email       | varchar   | unique, non-nullable |
 
+fullName- allow null: false 
+
+email- unique: true, allow null: false
+
+Users Table has a One to Many relationship with Blog Table
+
 ## Blogs
 
 | Column Name | Data Type     | Specifics |
@@ -18,3 +24,8 @@
 | blog        | text(for now) | non-nullable |
 | userId      | integer       | non-nullable |
 
+blog- allow null:false
+
+userId- references User Table's ID 
+
+Blog Table has a Many to One relationship with UsersTable
