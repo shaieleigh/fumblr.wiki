@@ -7,6 +7,6 @@
 
 * #### [MVP List](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Fumblr-Wiki-MVP-Page)
 * #### [Schema](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Schema)
-* #### [Sample State]()
+* #### [Sample State](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Sample-State)
 * #### [Back-end Routes]()
 * #### [Front-end Routes]()
