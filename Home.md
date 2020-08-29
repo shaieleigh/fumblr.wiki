@@ -9,4 +9,4 @@
 * #### [Schema](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Schema)
 * #### [Sample State](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Sample-State)
 * #### [Back-end Routes](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Back-end-Routes)
-* #### [Front-end Routes]()
+* #### [Front-end Routes](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Front-end-Routes)
