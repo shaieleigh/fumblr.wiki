@@ -7,11 +7,8 @@
 | Column Name | Data Type | Specifics |
 | ---         | ---       | ---       |
 | id          | integer   | primary key, unique, non-nullable |
-| fullName    | varchar   | non-nullable |
 | email       | varchar   | unique, non-nullable |
 | hashedPassword | varchar | unique, non-nullable |
-
-fullName- allow null: false 
 
 email- unique: true, allow null: false
 
