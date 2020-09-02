@@ -21,11 +21,36 @@ Users Table has a One to Many relationship with Blog Table
 | Column Name | Data Type     | Specifics |
 | ---         | ---           | ---       |
 | id          | integer       | primary key, unique, non-nullable |
+| title       | varchar       | nullable  |
 | blog        | text(for now) | non-nullable |
+| description | varchar       | nullable  |
+| mediaUrl    | varchar       | nullable  |
 | userId      | integer       | non-nullable |
+| blogTypeId  | integer       | non-nullable |
+
+title- allow null:true
 
 blog- allow null:false
 
+description- allow:true
+
+mediaUrl- allow null:true
+
 userId- references User Table's ID 
 
+blogTypeId- references Blog Type Table's ID
+
 Blog Table has a Many to One relationship with UsersTable
+
+Blog Table has a Many to One relationship with Blog Type
+
+## Blog Type
+
+| Column Name | Data Type    |  Specifics  |
+| ---         | ---          | ---         |
+| id          | integer      | primary key, unique, non-nullable |
+| blogType    | varchar      | unique non-nullable |
+
+blogType- unique:true, allow null: false
+
+Blog Type Table has a One to Many relationship with Blog Table
