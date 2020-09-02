@@ -7,11 +7,11 @@
 
 
 ## USER/SESSION 
-* **_POST/_** _api/session_
+* **_POST/_** _api/user_
 
      Sign up a user
 
-* **_GET/_** _api/session/:id_
+* **_PUT/_** _api/session/:id_
 
      Logs in a user
 
@@ -19,7 +19,7 @@
 
      Logs out a user
 
-## BLOG
+## BLOGS
 
 * **_POST/_** _api/blog_
 
