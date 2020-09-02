@@ -22,12 +22,5 @@
 
     Signup Page/Session Form
 
-* /blog
-
-    Create a blog
-
-* /blog/:blogId
-
-    Edit/Delete blog
 
 
