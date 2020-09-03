@@ -42,15 +42,4 @@ blogType- allow null:false
 
 Blog Table has a Many to One relationship with UsersTable
 
-Blog Table has a Many to One relationship with Blog Type
 
-## Blog Type
-
-| Column Name | Data Type    |  Specifics  |
-| ---         | ---          | ---         |
-| id          | integer      | primary key, unique, non-nullable |
-| blogType    | varchar      | unique non-nullable |
-
-blogType- unique:true, allow null: false
-
-Blog Type Table has a One to Many relationship with Blog Table
