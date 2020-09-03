@@ -54,37 +54,3 @@
           blogTypeId: 5
        }
 
-# Blog Types
-
-    1 {  
-          id: 1,
-          blogType: Blog Text 
-       }
-
-    2 {  
-          id: 2,
-          blogType: Quote Text 
-       }
-    
-    3 {  
-          id: 3,
-          blogType: Image
-       }
-
-    4 {  
-          id: 4,
-          blogType: Video 
-       }
-
-    5 {  
-          id: 1,
-          blogType: Audio
-       }
-
-    6 {  
-          id: 1,
-          blogType: Giphy
-       }
-
-
-
