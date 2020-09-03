@@ -21,15 +21,15 @@
 
 ## BLOGS
 
-* **_POST/_** _api/blog_
+* **_POST/_** _api/blogs_
 
      Creates a blog
 
-* **_PATCH/_** _api/blog/:blogId_
+* **_PATCH/_** _api/blogs/:blogId_
 
     Edits a blog
 
-* **_DELETE/_** _api/blog/:blogId_
+* **_DELETE/_** _api/blogs/:blogId_
 
     destroys a blog, permanent deletion 
 
