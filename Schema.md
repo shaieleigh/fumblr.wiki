@@ -1,6 +1,6 @@
 # [Fumblr Schema](https://drawsql.app/appacademy/diagrams/fumblr/embed)
 
-![Fumblr Schema](https://raw.githubusercontent.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/master/fumblrSchema1.png)
+![Fumblr Schema](https://raw.githubusercontent.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/master/schemaFumblr3.png)
 
 ## Users Table
 
