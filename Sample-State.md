@@ -1,22 +1,28 @@
+# Auth
+
+    1 {   
+          id: 1,
+          username: mranderson,
+          email: "Mr@Anderson.com",
+       }
+   
+
 # Users
 
    
      1 {  
           id: 1,
           username: mranderson,
-          email: "Mr@Anderson.com",
        }
      
     2 {  
           id: 2,
           username: mrsmith,
-          email: "Mr@Smith.com",
        }
 
     3 {  
           id: 3,
           username: demouser,
-          email: "demo@user.com",
        }
 
 
