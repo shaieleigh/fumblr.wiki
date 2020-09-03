@@ -38,7 +38,7 @@ mediaUrl- allow null:true
 
 userId- references User Table's ID 
 
-blogType- allow null:false
+blogType- allow null:false, enum: 'audio', 'video', 'image', 'quote', 'text', 'giphy'
 
 Blog Table has a Many to One relationship with UsersTable
 
