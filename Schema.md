@@ -26,7 +26,7 @@ Users Table has a One to Many relationship with Blog Table
 | description | varchar       | nullable  |
 | mediaUrl    | varchar       | nullable  |
 | userId      | integer       | non-nullable |
-| blogTypeId  | integer       | non-nullable |
+| blogType    | enum          | non-nullable |
 
 title- allow null:true
 
@@ -38,7 +38,7 @@ mediaUrl- allow null:true
 
 userId- references User Table's ID 
 
-blogTypeId- references Blog Type Table's ID
+blogType- allow null:false
 
 Blog Table has a Many to One relationship with UsersTable
 
